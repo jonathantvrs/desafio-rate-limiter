@@ -29,7 +29,7 @@ O infrator fica bloqueado por um tempo configurável, rejeitando novas requisiç
 ## Configurações (.env)
 
 O comportamento do Rate Limiter é totalmente parametrizável via variáveis de ambiente. Na raiz do projeto, você encontrará o arquivo .env:
-
+```
 PORT=8080
 RATE_LIMIT_IP=10
 RATE_LIMIT_TOKEN_DEFAULT=100
@@ -38,7 +38,7 @@ BLOCK_TIME_MINUTES=5
 REDIS_HOST=redis:6379
 REDIS_PASSWORD=
 REDIS_DB=0
-
+```
 
 Importante: CUSTOM_TOKEN_LIMITS permite definir limites específicos para tokens nomeados, ignorando o limite padrão de tokens.
 
